@@ -1,0 +1,8 @@
+{
+  "mis_a_jour": "2026-12-22",
+  "note": "Liste lue par CapNoor Update. Ajouter une application ici la fait apparaitre sur son PC sans reconstruire le programme.",
+  "apps": [
+    { "id": "pingai", "name": "Ping AI", "kind": "pingai", "channel": "onepro182/PingAI_Update" },
+    { "id": "eco", "name": "ECO Electronica", "kind": "eco", "channel": "onepro182/ECO_Update" }
+  ]
+}
