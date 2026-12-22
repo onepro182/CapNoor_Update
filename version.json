@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "file": "CapNoor-Update-0.1.0-win-x64.zip",
-  "size": 135728284,
-  "sha256": "e93d0610c11c137ce4d7d93d42ad2f442443d537fae8eb5dd8aa35fc550f1387",
-  "url": "https://github.com/onepro182/CapNoor_Update/releases/download/v0.1.0/CapNoor-Update-0.1.0-win-x64.zip",
-  "notes": "Premiere version : verifie Ping AI et ECO, telecharge seulement le petit paquet de code, l'installe et relance."
+  "version": "0.1.1",
+  "file": "CapNoor-Update-0.1.1-win-x64.zip",
+  "size": 135729000,
+  "sha256": "aa7c45bb8f99ce98c36202a932aebe5e4c34ed1bee1fe7f0d41f0b523780eb61",
+  "url": "https://github.com/onepro182/CapNoor_Update/releases/download/v0.1.1/CapNoor-Update-0.1.1-win-x64.zip",
+  "notes": "Verifie Ping AI et ECO, telecharge seulement le petit paquet de code, l'installe et relance."
 }
